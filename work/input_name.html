@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Input name: <input type="text" id="name">
+     <button id="submit" onclick="clicksubmit()">Submit</button>
+    <p id="output">....</p>
+    <script>
+        function clicksubmit() {
+            //alert('เดชาธร')
+            let n = document.getElementById('name').value 
+            //document.write(n)
+            document.getElementById('output').innerHTML = n
+        }
+    </script>
+</body>
+</html>

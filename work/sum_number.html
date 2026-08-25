@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let n1 = 0
+        let n2 = 0
+    </script>
+</head>
+<body>
+    Input number 1: <input type="text" id="num1">
+    <br>
+    Input number 2: <input type="text" id="num2">
+    <br>
+    <button id="submit" onclick="clickSubmit()">Submit</button>
+    <button id="Reset" onclick="clickReset()">Reset</button>
+    <pr>
+    <p id="output">...</p>
+    <script>
+        function clickSubmit() {
+            n1 = Number (document.getElementById('num1').value)
+            n2 = Number (document.getElementById('num2').value)
+            //n1 = parseFloat(document.getElementById('num1').value)
+            //n2 = parseFloat(document.getElementById('num2').value)
+            //n1 = parseInt(document.getElementById('num1').value)
+            //n2 = parseInt(document.getElementById('num2').value)
+            document.getElementById('output').innerHTML = n1 + n2
+
+        }
+    </script>
+
+
+</body>
+</html>

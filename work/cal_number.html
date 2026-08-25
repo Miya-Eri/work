@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            text-align: center; margin-top: 20px; 
+            background-color: rgb(229, 255, 0); 
+            padding: 20px;
+            width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 10px;
+
+        }
+        input {
+            margin-bottom: 10px;
+        }
+        button{
+            margin: 10px;
+            padding: 10px;
+            height: 30px;
+        }
+    </style>
+    <script>
+        let n1 = 0
+        let n2 = 0
+    </script>
+</head>
+<body>
+    <div> 
+        <p> โปรแกรม + - * / </p>
+        Input Number1: <input type="text" id="num1">
+        <br>
+        Input Number2: <input type="text" id="num2">
+        <br>
+        <button onclick="clickSubmit1()">+</button>
+        <button onclick="clickSubmit2()">-</button>
+        <button onclick="clickSubmit3()">*</button>
+        <button onclick="clickSubmit4()">/</button>
+        <br>
+        <p id="result">...</p>
+        <br>
+        <button onclick="clickReset()">Reset</button>
+    </div>
+    <script>
+        function setValue() {
+            n1 = Number(document.getElementById('num1').value)
+            n2 = Number(document.getElementById('num2').value)
+        }
+        function clickSubmit1() {
+            setValue();
+            document.getElementById('result').innerHTML = n1 + n2
+        }
+        function clickSubmit2() {
+            setValue();
+            document.getElementById('result').innerHTML = n1 - n2
+        }
+        function clickSubmit3() {
+            setValue();
+            document.getElementById('result').innerHTML = n1 * n2 
+        }
+        function clickSubmit4() {
+            setValue();
+            document.getElementById('result').innerHTML = n1 / n2
+        }
+        function clickReset() {
+        document.getElementById('num1').value = "";
+        document.getElementById('num2').value = "";
+        document.getElementById('result').innerHTML = "...";
+}
+
+    </script>
+</body>
+</html>
